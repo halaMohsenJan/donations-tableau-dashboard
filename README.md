@@ -11,15 +11,17 @@ An interactive Tableau dashboard that analyzes donation activity over time, by i
 
 ## Data
 
-- **Source:** Ehsan platform donation statistics, published as open data by the Saudi Data and Artificial Intelligence Authority (SDAIA). Dataset title: "إحصائيات التبرعات لمنصة إحسان بشكل ربعي لسنة 2024" (Ehsan Platform Donation Statistics, Quarterly, 2024).
-- **License:** Saudi Open Data License (رخصة البيانات المفتوحة). Reuse requires attribution to SDAIA.
-- **Cleaning:** user IDs are anonymized, and the file contains no names, emails, or phone numbers.
-- **Size:** about 40,000 rows
-- **Key fields:** `User_ID`, `Donation_Timestamp`, `Donation_Date`, `Year`, `Month_Name`, `Quarter`, `Donation_Amount`, `Initiative_Category`, `Payment_Method`, `Title_Missing_Flag`
+Three open datasets from the Ehsan platform, published by the Saudi Data and Artificial Intelligence Authority (SDAIA):
 
-## Attribution
+1. **إحصائيات التبرعات لمنصة إحسان بشكل ربعي لسنة 2023** (Ehsan Platform Donation Statistics, Quarterly, 2023)
+2. **إحصائيات التبرعات لمنصة إحسان بشكل ربعي لسنة 2024** (Ehsan Platform Donation Statistics, Quarterly, 2024)
+3. **عينة لتبرعات 1500 معرف على منصة إحسان** (Sample of 1,500 Donor IDs on the Ehsan Platform)
 
-Data: Saudi Data and Artificial Intelligence Authority (SDAIA), Ehsan Platform Donation Statistics, licensed under the Saudi Open Data License.
+**License:** Open Data License (رخصة البيانات المفتوحة), as listed on each dataset's page.
+
+**Cleaning:** user IDs are anonymized, and the processed file contains no names, emails, or phone numbers.
+
+**Key fields:** `User_ID`, `Donation_Timestamp`, `Donation_Date`, `Year`, `Month_Name`, `Quarter`, `Donation_Amount`, `Initiative_Category`, `Payment_Method`, `Title_Missing_Flag`
 
 ## Tools
 
