@@ -17,7 +17,9 @@ Three open datasets from the Ehsan platform, published by the Saudi Data and Art
 2. **إحصائيات التبرعات لمنصة إحسان بشكل ربعي لسنة 2024** (Ehsan Platform Donation Statistics, Quarterly, 2024)
 3. **عينة لتبرعات 1500 معرف على منصة إحسان** (Sample of 1,500 Donor IDs on the Ehsan Platform)
 
-**License:** Open Data License (رخصة البيانات المفتوحة), as listed on each dataset's page.
+**License:** Open Data License v2.0 (رخصة استخدام البيانات المفتوحة، النسخة 2.0، مارس 2023). A full copy is included in this repository as `LICENSE-Open-Data-License-v2.0.pdf`.
+
+**Scope:** this license does not cover personal data. User IDs in the processed file are anonymized and contain no names, emails, or phone numbers.
 
 **Cleaning:** user IDs are anonymized, and the processed file contains no names, emails, or phone numbers.
 
